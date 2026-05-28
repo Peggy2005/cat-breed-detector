@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Large data (regenerate with scripts)
+data/raw/
+data/labeled/
+data/dataset/
+
+# Training runs output
+runs/
+
+# Playwright / Colab artifacts
+.playwright-mcp/
+.claude-flow/
+.swarm/
+.claude/
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Test images (too large)
+data/multi_cat_test/raw/
+
+# Zip
+*.zip

@@ -1,0 +1,11 @@
+names:
+- abyssinian
+- tabby
+- calico
+- black_cat
+- maine_coon
+nc: 5
+path: /Users/lin/Desktop/lpx-agent/cc/cat-breed-detector/data/dataset
+test: images/test
+train: images/train
+val: images/val
